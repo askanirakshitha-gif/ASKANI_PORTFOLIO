@@ -16,7 +16,7 @@ export default function About() {
       {/* Bio Narrative (Full Width without Pillars Box) */}
       <div className="max-w-4xl space-y-5 text-[#b4abcc] leading-relaxed text-base sm:text-lg">
         <p>
-          Hello! I am <span className="text-[#f5f3ff] font-semibold">Askani Rakshitha</span>, an undergraduate student pursuing my Bachelor of Engineering in{' '}
+          Hello! I am <span className="text-[#f5f3ff] font-semibold">Askani Rakshitha</span>, a pre-final year student pursuing my Bachelor of Engineering in{' '}
           <span className="text-[#c770f0] font-medium">Information Science and Engineering</span> at{' '}
           <span className="text-[#f5f3ff] font-semibold">Acharya Institute of Technology, Bengaluru</span>.
         </p>
@@ -41,6 +41,7 @@ export default function About() {
             <div>
               <h4 className="text-xs font-mono uppercase text-[#8a7ea6]">Department & College</h4>
               <p className="text-sm font-semibold text-[#f5f3ff] mt-0.5">B.E. ISE @ Acharya Institute of Technology</p>
+              <p className="text-xs font-mono text-[#c770f0] mt-1">CGPA: 9.3 / 10.0 • Graduating 2028</p>
             </div>
           </div>
 

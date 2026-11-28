@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import { Mail, ArrowRight, Download } from 'lucide-react';
-import { GithubIcon, LinkedinIcon } from './SocialIcons';
+import { Mail, ArrowRight, Download, Phone } from 'lucide-react';
+import { GithubIcon, LinkedinIcon, LeetcodeIcon } from './SocialIcons';
 import ParticleCanvas from './ParticleCanvas';
 import DeveloperIllustration from './DeveloperIllustration';
 import { portfolioData } from '../../data/portfolioData';
@@ -78,7 +78,7 @@ export default function Hero() {
           </div>
 
           <p className="text-[#b4abcc] text-base md:text-lg max-w-xl leading-relaxed">
-            Information Science & Engineering undergraduate at{' '}
+            Information Science & Engineering pre-final year student at{' '}
             <span className="text-white font-semibold">
               Acharya Institute of Technology, Bengaluru
             </span>
@@ -96,7 +96,8 @@ export default function Hero() {
             </a>
 
             <a
-              href="#resume"
+              href={personal.resumeUrl}
+              download="Askani_Rakshitha_Resume.pdf"
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg border border-[#c770f0]/60 text-[#c770f0] font-mono text-sm tracking-wide hover:bg-[#c770f0]/10 hover:-translate-y-0.5 transition-all"
             >
               <Download className="w-4 h-4" />
@@ -105,7 +106,7 @@ export default function Hero() {
           </div>
 
           {/* Social Links Dock */}
-          <div className="flex items-center gap-5 pt-4">
+          <div className="flex flex-wrap items-center gap-4 pt-4">
             <span className="text-xs font-mono uppercase text-[#8a7ea6] tracking-widest">
               Connect:
             </span>
@@ -115,6 +116,7 @@ export default function Hero() {
               rel="noreferrer"
               className="p-2.5 rounded-lg bg-[#171128] border border-[#2d224a] text-[#e9d5ff] hover:text-[#c770f0] hover:border-[#c770f0]/60 hover:-translate-y-1 transition-all"
               aria-label="GitHub Profile"
+              title="GitHub"
             >
               <GithubIcon className="w-5 h-5" />
             </a>
@@ -124,15 +126,35 @@ export default function Hero() {
               rel="noreferrer"
               className="p-2.5 rounded-lg bg-[#171128] border border-[#2d224a] text-[#e9d5ff] hover:text-[#c770f0] hover:border-[#c770f0]/60 hover:-translate-y-1 transition-all"
               aria-label="LinkedIn Profile"
+              title="LinkedIn"
             >
               <LinkedinIcon className="w-5 h-5" />
+            </a>
+            <a
+              href={personal.leetcode}
+              target="_blank"
+              rel="noreferrer"
+              className="p-2.5 rounded-lg bg-[#171128] border border-[#2d224a] text-[#e9d5ff] hover:text-[#c770f0] hover:border-[#c770f0]/60 hover:-translate-y-1 transition-all"
+              aria-label="LeetCode Profile"
+              title="LeetCode"
+            >
+              <LeetcodeIcon className="w-5 h-5" />
             </a>
             <a
               href={`mailto:${personal.email}`}
               className="p-2.5 rounded-lg bg-[#171128] border border-[#2d224a] text-[#e9d5ff] hover:text-[#c770f0] hover:border-[#c770f0]/60 hover:-translate-y-1 transition-all"
               aria-label="Email Contact"
+              title={personal.email}
             >
               <Mail className="w-5 h-5" />
+            </a>
+            <a
+              href={`tel:${personal.phone}`}
+              className="p-2.5 rounded-lg bg-[#171128] border border-[#2d224a] text-[#e9d5ff] hover:text-[#c770f0] hover:border-[#c770f0]/60 hover:-translate-y-1 transition-all"
+              aria-label="Phone Number"
+              title={personal.phone}
+            >
+              <Phone className="w-5 h-5" />
             </a>
           </div>
         </div>

@@ -2,14 +2,19 @@ export const portfolioData = {
   personal: {
     name: "Askani Rakshitha",
     monogram: "AR",
-    role: "Information Science & Engineering Undergraduate",
+    role: "Information Science & Engineering Pre-Final Year Student",
     college: "Acharya Institute of Technology, Bengaluru",
+    cgpa: "9.3 / 10.0",
+    graduationYear: "Expected July 2028",
+    phone: "9632727018",
     email: "askanirakshitha@gmail.com",
     github: "https://github.com/askanirakshitha-gif",
     linkedin: "https://www.linkedin.com/in/askani-rakshitha-735137338?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-    bio: "Information Science and Engineering undergraduate at Acharya Institute of Technology, Bengaluru. Passionate about building clinical AI prototypes, computer vision diagnostics, and decentralized finance risk simulation systems.",
+    leetcode: "https://leetcode.com/u/Ca0NairOjg/",
+    resumeUrl: "/Askani_Rakshitha_Resume.pdf",
+    bio: "Information Science and Engineering pre-final year student at Acharya Institute of Technology, Bengaluru. Passionate about building clinical AI prototypes, computer vision diagnostics, and decentralized finance risk simulation systems.",
     typewriterRoles: [
-      "Information Science & Engineering Undergraduate",
+      "Information Science & Engineering Pre-Final Year Student",
       "Prompt Engineer",
       "AI/ML Builder",
       "Full-Stack Developer"

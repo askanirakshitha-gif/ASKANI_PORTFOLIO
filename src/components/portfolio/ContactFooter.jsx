@@ -1,6 +1,6 @@
 import React from 'react';
-import { Mail, ArrowUp } from 'lucide-react';
-import { GithubIcon, LinkedinIcon } from './SocialIcons';
+import { Mail, ArrowUp, Phone } from 'lucide-react';
+import { GithubIcon, LinkedinIcon, LeetcodeIcon } from './SocialIcons';
 import { portfolioData } from '../../data/portfolioData';
 
 export default function ContactFooter() {
@@ -21,18 +21,19 @@ export default function ContactFooter() {
           </div>
           <h3 className="text-lg font-bold text-[#f5f3ff]">Askani Rakshitha</h3>
           <p className="text-xs font-mono text-[#9c91b8] max-w-md">
-            Information Science & Engineering undergraduate at Acharya Institute of Technology, Bengaluru.
+            Information Science & Engineering pre-final year student at Acharya Institute of Technology, Bengaluru.
           </p>
         </div>
 
         {/* Social Connects */}
-        <div className="flex items-center gap-4">
+        <div className="flex flex-wrap justify-center items-center gap-4">
           <a
             href={personal.github}
             target="_blank"
             rel="noreferrer"
             className="p-3 rounded-xl bg-[#171128] border border-[#2d224a] text-[#e9d5ff] hover:text-[#c770f0] hover:border-[#c770f0] hover:-translate-y-1 transition-all"
             aria-label="GitHub Profile"
+            title="GitHub"
           >
             <GithubIcon className="w-5 h-5" />
           </a>
@@ -42,8 +43,19 @@ export default function ContactFooter() {
             rel="noreferrer"
             className="p-3 rounded-xl bg-[#171128] border border-[#2d224a] text-[#e9d5ff] hover:text-[#c770f0] hover:border-[#c770f0] hover:-translate-y-1 transition-all"
             aria-label="LinkedIn Profile"
+            title="LinkedIn"
           >
             <LinkedinIcon className="w-5 h-5" />
+          </a>
+          <a
+            href={personal.leetcode}
+            target="_blank"
+            rel="noreferrer"
+            className="p-3 rounded-xl bg-[#171128] border border-[#2d224a] text-[#e9d5ff] hover:text-[#c770f0] hover:border-[#c770f0] hover:-translate-y-1 transition-all"
+            aria-label="LeetCode Profile"
+            title="LeetCode"
+          >
+            <LeetcodeIcon className="w-5 h-5" />
           </a>
           <a
             href={`mailto:${personal.email}`}
@@ -53,15 +65,32 @@ export default function ContactFooter() {
           >
             <Mail className="w-5 h-5" />
           </a>
+          <a
+            href={`tel:${personal.phone}`}
+            className="p-3 rounded-xl bg-[#171128] border border-[#2d224a] text-[#e9d5ff] hover:text-[#c770f0] hover:border-[#c770f0] hover:-translate-y-1 transition-all"
+            aria-label="Phone Number"
+            title={personal.phone}
+          >
+            <Phone className="w-5 h-5" />
+          </a>
         </div>
 
-        {/* Direct Gmail Link */}
-        <a
-          href={`mailto:${personal.email}`}
-          className="text-xs sm:text-sm font-mono text-[#c770f0] hover:text-[#e0aaff] underline decoration-[#c770f0]/40 underline-offset-4 transition-colors"
-        >
-          {personal.email}
-        </a>
+        {/* Direct Contact Details */}
+        <div className="flex flex-wrap items-center justify-center gap-4 text-xs sm:text-sm font-mono">
+          <a
+            href={`mailto:${personal.email}`}
+            className="text-[#c770f0] hover:text-[#e0aaff] underline decoration-[#c770f0]/40 underline-offset-4 transition-colors"
+          >
+            {personal.email}
+          </a>
+          <span className="text-[#4a3b6e]">•</span>
+          <a
+            href={`tel:${personal.phone}`}
+            className="text-[#c770f0] hover:text-[#e0aaff] underline decoration-[#c770f0]/40 underline-offset-4 transition-colors"
+          >
+            {personal.phone}
+          </a>
+        </div>
 
         {/* Back to Top */}
         <button
