@@ -415,7 +415,7 @@ export function SkillsDeveloperGraphic() {
 
         {/* Floating React Atom Badge */}
         <g className="animate-float" style={{ animationDuration: '3.6s' }}>
-          <rect x="242" y="42" width="76" height="76" rx="16" fill="#171128" stroke="#61DAFB" strokeWidth="2" />
+          <rect x="242" y="42" width="76" height="76" rx="16" fill="#07090E" stroke="#22D3EE" strokeWidth="2" />
           <circle cx="280" cy="80" r="4.5" fill="#61DAFB" />
           <ellipse cx="280" cy="80" rx="22" ry="8.5" stroke="#61DAFB" strokeWidth="2.2" />
           <ellipse cx="280" cy="80" rx="22" ry="8.5" transform="rotate(60 280 80)" stroke="#61DAFB" strokeWidth="2.2" />
@@ -424,7 +424,7 @@ export function SkillsDeveloperGraphic() {
 
         {/* Floating FastAPI / Python Badge */}
         <g className="animate-float" style={{ animationDelay: '0.9s', animationDuration: '4.2s' }}>
-          <rect x="278" y="156" width="76" height="76" rx="16" fill="#171128" stroke="#3ECF8E" strokeWidth="2" />
+          <rect x="278" y="156" width="76" height="76" rx="16" fill="#07090E" stroke="#A855F7" strokeWidth="2" />
           <circle cx="316" cy="194" r="22" fill="#009688" />
           <path d="M319 178L307 195H316L314 210L326 193H317L319 178Z" fill="#ffffff" />
         </g>

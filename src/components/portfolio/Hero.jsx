@@ -41,14 +41,14 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative min-h-[92vh] flex items-center justify-center overflow-hidden pt-24 pb-16 px-6 bg-gradient-to-b from-[#130d20] via-[#0e091a] to-[#0e091a]"
+      className="relative min-h-[92vh] flex items-center justify-center overflow-hidden pt-24 pb-16 px-6 bg-transparent"
     >
       {/* Dynamic Starfield & Constellation Background */}
       <ParticleCanvas />
 
-      {/* Subtle Ambient Cosmic Purple Glows */}
-      <div className="absolute top-1/4 left-1/10 w-96 h-96 rounded-full bg-[#c770f0]/10 blur-[140px] pointer-events-none" />
-      <div className="absolute bottom-1/4 right-1/10 w-96 h-96 rounded-full bg-[#7e22ce]/15 blur-[140px] pointer-events-none" />
+      {/* Subtle Ambient Void Cyan & Violet Glows */}
+      <div className="absolute top-1/4 left-1/10 w-96 h-96 rounded-full bg-[rgba(13,43,54,0.45)] blur-[140px] pointer-events-none" />
+      <div className="absolute bottom-1/4 right-1/10 w-96 h-96 rounded-full bg-[rgba(36,18,56,0.55)] blur-[140px] pointer-events-none" />
 
       <div className="relative z-10 max-w-6xl w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
         {/* Left Column: Soumyajit-Style Greeting, Name, Typewriter & CTAs */}
@@ -114,7 +114,7 @@ export default function Hero() {
               href={personal.github}
               target="_blank"
               rel="noreferrer"
-              className="p-2.5 rounded-lg bg-[#171128] border border-[#2d224a] text-[#e9d5ff] hover:text-[#c770f0] hover:border-[#c770f0]/60 hover:-translate-y-1 transition-all"
+              className="p-2.5 rounded-lg bg-[#07090E]/95 border border-[#22D3EE]/30 text-[#e9d5ff] hover:text-[#22D3EE] hover:border-[#A855F7]/75 shadow-[0_0_16px_rgba(34,211,238,0.12)] hover:shadow-[0_0_22px_rgba(34,211,238,0.32),0_0_28px_rgba(168,85,247,0.3)] hover:-translate-y-1 transition-all"
               aria-label="GitHub Profile"
               title="GitHub"
             >
@@ -124,7 +124,7 @@ export default function Hero() {
               href={personal.linkedin}
               target="_blank"
               rel="noreferrer"
-              className="p-2.5 rounded-lg bg-[#171128] border border-[#2d224a] text-[#e9d5ff] hover:text-[#c770f0] hover:border-[#c770f0]/60 hover:-translate-y-1 transition-all"
+              className="p-2.5 rounded-lg bg-[#07090E]/95 border border-[#22D3EE]/30 text-[#e9d5ff] hover:text-[#22D3EE] hover:border-[#A855F7]/75 shadow-[0_0_16px_rgba(34,211,238,0.12)] hover:shadow-[0_0_22px_rgba(34,211,238,0.32),0_0_28px_rgba(168,85,247,0.3)] hover:-translate-y-1 transition-all"
               aria-label="LinkedIn Profile"
               title="LinkedIn"
             >
@@ -134,7 +134,7 @@ export default function Hero() {
               href={personal.leetcode}
               target="_blank"
               rel="noreferrer"
-              className="p-2.5 rounded-lg bg-[#171128] border border-[#2d224a] text-[#e9d5ff] hover:text-[#c770f0] hover:border-[#c770f0]/60 hover:-translate-y-1 transition-all"
+              className="p-2.5 rounded-lg bg-[#07090E]/95 border border-[#22D3EE]/30 text-[#e9d5ff] hover:text-[#22D3EE] hover:border-[#A855F7]/75 shadow-[0_0_16px_rgba(34,211,238,0.12)] hover:shadow-[0_0_22px_rgba(34,211,238,0.32),0_0_28px_rgba(168,85,247,0.3)] hover:-translate-y-1 transition-all"
               aria-label="LeetCode Profile"
               title="LeetCode"
             >
@@ -142,7 +142,7 @@ export default function Hero() {
             </a>
             <a
               href={`mailto:${personal.email}`}
-              className="p-2.5 rounded-lg bg-[#171128] border border-[#2d224a] text-[#e9d5ff] hover:text-[#c770f0] hover:border-[#c770f0]/60 hover:-translate-y-1 transition-all"
+              className="p-2.5 rounded-lg bg-[#07090E]/95 border border-[#22D3EE]/30 text-[#e9d5ff] hover:text-[#22D3EE] hover:border-[#A855F7]/75 shadow-[0_0_16px_rgba(34,211,238,0.12)] hover:shadow-[0_0_22px_rgba(34,211,238,0.32),0_0_28px_rgba(168,85,247,0.3)] hover:-translate-y-1 transition-all"
               aria-label="Email Contact"
               title={personal.email}
             >
@@ -150,7 +150,7 @@ export default function Hero() {
             </a>
             <a
               href={`tel:${personal.phone}`}
-              className="p-2.5 rounded-lg bg-[#171128] border border-[#2d224a] text-[#e9d5ff] hover:text-[#c770f0] hover:border-[#c770f0]/60 hover:-translate-y-1 transition-all"
+              className="p-2.5 rounded-lg bg-[#07090E]/95 border border-[#22D3EE]/30 text-[#e9d5ff] hover:text-[#22D3EE] hover:border-[#A855F7]/75 shadow-[0_0_16px_rgba(34,211,238,0.12)] hover:shadow-[0_0_22px_rgba(34,211,238,0.32),0_0_28px_rgba(168,85,247,0.3)] hover:-translate-y-1 transition-all"
               aria-label="Phone Number"
               title={personal.phone}
             >

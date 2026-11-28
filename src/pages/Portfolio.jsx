@@ -16,7 +16,7 @@ export default function Portfolio() {
   const projectTitles = portfolioData.projects.map((p) => p.title);
 
   return (
-    <div className="min-h-screen bg-[#0e091a] text-[#f5f3ff] font-sans selection:bg-[#c770f0]/30 selection:text-[#e9d5ff] antialiased relative">
+    <div className="min-h-screen bg-transparent text-[#f8fafc] font-sans selection:bg-[#c770f0]/30 selection:text-[#e9d5ff] antialiased relative">
       {/* 1. Animated Preloader / Splash Screen */}
       {!splashFinished && (
         <SplashScreen onComplete={() => setSplashFinished(true)} />

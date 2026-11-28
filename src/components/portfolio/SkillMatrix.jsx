@@ -1,6 +1,7 @@
 import React from 'react';
 import { portfolioData } from '../../data/portfolioData';
 import { SkillPictureIcon, SkillsDeveloperGraphic } from './SkillLogoIcons';
+import TiltBox3D from './TiltBox3D';
 
 export default function SkillMatrix() {
   const { skills } = portfolioData;
@@ -8,55 +9,58 @@ export default function SkillMatrix() {
   const bottomGroups = skills.slice(3);
 
   const renderCategoryCard = (group, gIdx) => (
-    <div
+    <TiltBox3D
       key={group.category}
-      className="rounded-2xl bg-[#171128]/90 border border-[#2d224a] hover:border-[#c770f0]/50 p-5 sm:p-6 transition-all duration-300 shadow-lg hover:shadow-[#c770f0]/10 flex flex-col justify-between"
+      maxTilt={7}
+      className="rounded-2xl p-5 sm:p-6 flex flex-col justify-between"
     >
-      <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
-        <div>
-          <span className="text-[10px] font-mono text-[#c770f0] uppercase tracking-widest">
-            0{gIdx + 1} // Stack
-          </span>
-          <h3 className="text-lg sm:text-xl font-bold text-[#f5f3ff]">
-            {group.category}
-          </h3>
-        </div>
-        <span className="text-xs font-mono text-[#8a7ea6]">
-          {group.description}
-        </span>
-      </div>
-
-      {/* Animated Brand Picture Logos (Zero text clutter; tooltip appears on hover) */}
-      <div className="flex flex-wrap items-center gap-4 sm:gap-5 pt-2">
-        {group.items.map((item, iIdx) => (
-          <div
-            key={`${group.category}-${item.id}`}
-            className="group relative flex flex-col items-center cursor-pointer"
-            style={{
-              animation: `float 3.8s ease-in-out infinite`,
-              animationDelay: `${(gIdx * 0.3 + iIdx * 0.22).toFixed(2)}s`,
-            }}
-            title={item.name}
-            aria-label={item.name}
-          >
-            {/* Animated Skill Brand Picture */}
-            <div className="p-2.5 rounded-2xl bg-[#0e091a]/90 border border-[#2d224a] group-hover:border-[#c770f0] group-hover:scale-125 group-hover:-translate-y-2 group-hover:shadow-[0_0_20px_rgba(199,112,240,0.5)] transition-all duration-300">
-              <SkillPictureIcon
-                id={item.id}
-                className="w-11 h-11 sm:w-12 sm:h-12"
-              />
-            </div>
-
-            {/* Floating Animated Tooltip Label on Hover */}
-            <div className="pointer-events-none opacity-0 group-hover:opacity-100 -translate-y-1 group-hover:-translate-y-2 transition-all duration-200 absolute -top-9 left-1/2 -translate-x-1/2 whitespace-nowrap z-30">
-              <span className="px-2.5 py-1 rounded-md bg-[#c770f0] text-[#0e091a] font-mono text-[11px] font-bold shadow-lg">
-                {item.name}
-              </span>
-            </div>
+      <div className="relative z-10" style={{ transformStyle: 'preserve-3d' }}>
+        <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <span className="text-[10px] font-mono text-[#22D3EE] uppercase tracking-widest">
+              0{gIdx + 1} // Stack
+            </span>
+            <h3 className="text-lg sm:text-xl font-bold text-[#f5f3ff]">
+              {group.category}
+            </h3>
           </div>
-        ))}
+          <span className="text-xs font-mono text-[#8a7ea6]">
+            {group.description}
+          </span>
+        </div>
+
+        {/* Animated Brand Picture Logos (Zero text clutter; tooltip appears on hover) */}
+        <div className="flex flex-wrap items-center gap-4 sm:gap-5 pt-2">
+          {group.items.map((item, iIdx) => (
+            <div
+              key={`${group.category}-${item.id}`}
+              className="group/icon relative flex flex-col items-center cursor-pointer transition-transform duration-300 group-hover:[transform:translateZ(18px)]"
+              style={{
+                animation: `float 3.8s ease-in-out infinite`,
+                animationDelay: `${(gIdx * 0.3 + iIdx * 0.22).toFixed(2)}s`,
+              }}
+              title={item.name}
+              aria-label={item.name}
+            >
+              {/* Animated Skill Brand Picture Box */}
+              <div className="p-2.5 rounded-2xl bg-[#07090E]/95 border border-[#22D3EE]/30 shadow-[0_0_15px_rgba(34,211,238,0.12)] group-hover/icon:border-[#A855F7] group-hover/icon:scale-125 group-hover/icon:-translate-y-2 group-hover/icon:shadow-[0_0_22px_rgba(34,211,238,0.35),0_0_26px_rgba(168,85,247,0.45)] transition-all duration-300">
+                <SkillPictureIcon
+                  id={item.id}
+                  className="w-11 h-11 sm:w-12 sm:h-12"
+                />
+              </div>
+
+              {/* Floating Animated Tooltip Label on Hover */}
+              <div className="pointer-events-none opacity-0 group-hover/icon:opacity-100 -translate-y-1 group-hover/icon:-translate-y-2 transition-all duration-200 absolute -top-9 left-1/2 -translate-x-1/2 whitespace-nowrap z-30">
+                <span className="px-2.5 py-1 rounded-md bg-[#c770f0] text-[#07090E] font-mono text-[11px] font-bold shadow-lg">
+                  {item.name}
+                </span>
+              </div>
+            </div>
+          ))}
+        </div>
       </div>
-    </div>
+    </TiltBox3D>
   );
 
   return (

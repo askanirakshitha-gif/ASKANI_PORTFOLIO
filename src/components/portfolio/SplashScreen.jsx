@@ -38,9 +38,13 @@ export default function SplashScreen({ onComplete }) {
   return (
     <div
       onClick={handleSkip}
-      className={`fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#0e091a] transition-all duration-700 select-none cursor-pointer ${
+      className={`fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#07090e] transition-all duration-700 select-none cursor-pointer ${
         isFading ? 'opacity-0 scale-105 pointer-events-none' : 'opacity-100 scale-100'
       }`}
+      style={{
+        backgroundImage:
+          'radial-gradient(circle at 12% 18%, rgba(13, 43, 54, 0.75) 0%, transparent 42%), radial-gradient(circle at 85% 65%, rgba(36, 18, 56, 0.85) 0%, transparent 50%), radial-gradient(circle at 15% 88%, rgba(13, 43, 54, 0.5) 0%, transparent 40%)',
+      }}
     >
       {/* Background ambient cosmic purple radial glow */}
       <div className="absolute w-[450px] h-[450px] rounded-full bg-[#c770f0]/15 blur-[130px] pointer-events-none animate-pulse" />

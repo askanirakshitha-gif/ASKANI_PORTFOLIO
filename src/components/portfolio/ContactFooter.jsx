@@ -12,11 +12,11 @@ export default function ContactFooter() {
   };
 
   return (
-    <footer className="bg-[#130d20] border-t border-[#2d224a]/80 pt-16 pb-12 px-6 mt-16">
+    <footer className="bg-[#07090e]/80 backdrop-blur-md border-t border-white/10 pt-16 pb-12 px-6 mt-16">
       <div className="max-w-6xl mx-auto flex flex-col items-center text-center space-y-8">
         {/* Brand Monogram */}
         <div className="flex flex-col items-center gap-2">
-          <div className="w-12 h-12 rounded-xl bg-[#0e091a] border border-[#c770f0]/45 flex items-center justify-center font-mono font-bold text-[#c770f0] text-lg shadow-[0_0_15px_rgba(199,112,240,0.3)]">
+          <div className="w-12 h-12 rounded-xl bg-[#07090E] border border-[#22D3EE]/35 flex items-center justify-center font-mono font-bold text-[#c770f0] text-lg shadow-[0_0_20px_rgba(34,211,238,0.2),0_0_24px_rgba(168,85,247,0.22)]">
             AR
           </div>
           <h3 className="text-lg font-bold text-[#f5f3ff]">Askani Rakshitha</h3>
@@ -31,7 +31,7 @@ export default function ContactFooter() {
             href={personal.github}
             target="_blank"
             rel="noreferrer"
-            className="p-3 rounded-xl bg-[#171128] border border-[#2d224a] text-[#e9d5ff] hover:text-[#c770f0] hover:border-[#c770f0] hover:-translate-y-1 transition-all"
+            className="p-3 rounded-xl bg-[#07090E] border border-[#22D3EE]/30 text-[#e9d5ff] hover:text-[#22D3EE] hover:border-[#A855F7]/75 shadow-[0_0_16px_rgba(34,211,238,0.12)] hover:shadow-[0_0_22px_rgba(34,211,238,0.32),0_0_28px_rgba(168,85,247,0.3)] hover:-translate-y-1 transition-all"
             aria-label="GitHub Profile"
             title="GitHub"
           >
@@ -41,7 +41,7 @@ export default function ContactFooter() {
             href={personal.linkedin}
             target="_blank"
             rel="noreferrer"
-            className="p-3 rounded-xl bg-[#171128] border border-[#2d224a] text-[#e9d5ff] hover:text-[#c770f0] hover:border-[#c770f0] hover:-translate-y-1 transition-all"
+            className="p-3 rounded-xl bg-[#07090E] border border-[#22D3EE]/30 text-[#e9d5ff] hover:text-[#22D3EE] hover:border-[#A855F7]/75 shadow-[0_0_16px_rgba(34,211,238,0.12)] hover:shadow-[0_0_22px_rgba(34,211,238,0.32),0_0_28px_rgba(168,85,247,0.3)] hover:-translate-y-1 transition-all"
             aria-label="LinkedIn Profile"
             title="LinkedIn"
           >
@@ -51,7 +51,7 @@ export default function ContactFooter() {
             href={personal.leetcode}
             target="_blank"
             rel="noreferrer"
-            className="p-3 rounded-xl bg-[#171128] border border-[#2d224a] text-[#e9d5ff] hover:text-[#c770f0] hover:border-[#c770f0] hover:-translate-y-1 transition-all"
+            className="p-3 rounded-xl bg-[#07090E] border border-[#22D3EE]/30 text-[#e9d5ff] hover:text-[#22D3EE] hover:border-[#A855F7]/75 shadow-[0_0_16px_rgba(34,211,238,0.12)] hover:shadow-[0_0_22px_rgba(34,211,238,0.32),0_0_28px_rgba(168,85,247,0.3)] hover:-translate-y-1 transition-all"
             aria-label="LeetCode Profile"
             title="LeetCode"
           >
@@ -59,7 +59,7 @@ export default function ContactFooter() {
           </a>
           <a
             href={`mailto:${personal.email}`}
-            className="p-3 rounded-xl bg-[#171128] border border-[#2d224a] text-[#e9d5ff] hover:text-[#c770f0] hover:border-[#c770f0] hover:-translate-y-1 transition-all"
+            className="p-3 rounded-xl bg-[#07090E] border border-[#22D3EE]/30 text-[#e9d5ff] hover:text-[#22D3EE] hover:border-[#A855F7]/75 shadow-[0_0_16px_rgba(34,211,238,0.12)] hover:shadow-[0_0_22px_rgba(34,211,238,0.32),0_0_28px_rgba(168,85,247,0.3)] hover:-translate-y-1 transition-all"
             aria-label="Email Address"
             title={personal.email}
           >
@@ -67,7 +67,7 @@ export default function ContactFooter() {
           </a>
           <a
             href={`tel:${personal.phone}`}
-            className="p-3 rounded-xl bg-[#171128] border border-[#2d224a] text-[#e9d5ff] hover:text-[#c770f0] hover:border-[#c770f0] hover:-translate-y-1 transition-all"
+            className="p-3 rounded-xl bg-[#07090E] border border-[#22D3EE]/30 text-[#e9d5ff] hover:text-[#22D3EE] hover:border-[#A855F7]/75 shadow-[0_0_16px_rgba(34,211,238,0.12)] hover:shadow-[0_0_22px_rgba(34,211,238,0.32),0_0_28px_rgba(168,85,247,0.3)] hover:-translate-y-1 transition-all"
             aria-label="Phone Number"
             title={personal.phone}
           >
@@ -96,7 +96,7 @@ export default function ContactFooter() {
         <button
           type="button"
           onClick={scrollToTop}
-          className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#0e091a] border border-[#2d224a] text-xs font-mono text-[#b4abcc] hover:text-[#c770f0] hover:border-[#c770f0] transition-colors"
+          className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#07090E] border border-[#22D3EE]/30 text-xs font-mono text-[#b4abcc] hover:text-[#22D3EE] hover:border-[#A855F7]/75 shadow-[0_0_14px_rgba(34,211,238,0.12)] hover:-translate-y-0.5 transition-all"
         >
           <ArrowUp className="w-3.5 h-3.5" />
           <span>Back to Top</span>

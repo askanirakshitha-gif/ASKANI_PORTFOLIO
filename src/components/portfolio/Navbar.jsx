@@ -27,8 +27,8 @@ export default function Navbar() {
     <nav
       className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
         isScrolled || menuOpen
-          ? 'bg-[#130d20]/95 backdrop-blur-md border-b border-[#2d224a]/80 shadow-lg py-3.5'
-          : 'bg-[#171126]/65 backdrop-blur-sm py-4'
+          ? 'bg-[#07090e]/90 backdrop-blur-md border-b border-white/10 shadow-lg py-3.5'
+          : 'bg-[#07090e]/50 backdrop-blur-sm border-b border-white/5 py-4'
       }`}
     >
       <div className="max-w-6xl mx-auto px-6 flex items-center justify-between">
@@ -59,7 +59,7 @@ export default function Navbar() {
 
       {/* Centered Pop-up Menu Overlay (Exact Image 3 Layout & Style) */}
       {menuOpen && (
-        <div className="bg-[#130d20]/95 backdrop-blur-lg border-b border-[#2d224a] px-6 py-7 shadow-2xl">
+        <div className="bg-[#07090e]/95 backdrop-blur-lg border-b border-white/10 px-6 py-7 shadow-2xl">
           <div className="max-w-xs mx-auto flex flex-col items-center space-y-5">
             {navLinks.map((link) => {
               const IconComp = link.icon;
